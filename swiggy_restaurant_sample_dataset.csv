@@ -1,0 +1,11 @@
+Restaurant_ID,Restaurant_Name,City,Area,Cuisine,Rating_Out_of_5,Cost_for_Two_INR,Delivery_Time_Minutes,Sample_Total_Orders,Popular_Dish
+1,Anjappar,Chennai,T. Nagar,"South Indian, Chettinad",4.2,500,42,1250,Chicken Chettinad
+2,Sangeetha,Chennai,Adyar,"South Indian, Vegetarian",4.3,350,35,980,Mini Tiffin
+3,A2B,Chennai,Velachery,"South Indian, Sweets",4.1,300,38,1100,Ghee Pongal
+4,SS Hyderabad Biryani,Chennai,Porur,"Biryani, North Indian",4.0,450,48,1500,Chicken Biryani
+5,Pizza Hut,Chennai,Anna Nagar,"Pizza, Italian",3.9,600,40,850,Margherita Pizza
+6,Domino's Pizza,Chennai,Tambaram,"Pizza, Fast Food",4.0,550,36,920,Farmhouse Pizza
+7,Burger King,Chennai,OMR,"Burgers, Fast Food",4.1,400,32,780,Whopper
+8,Dindigul Thalappakatti,Chennai,Guindy,"Biryani, South Indian",4.2,650,50,1350,Dindigul Biryani
+9,The Belgian Waffle Co.,Chennai,Nungambakkam,"Desserts, Waffles",4.4,250,30,620,Chocolate Waffle
+10,KFC,Chennai,Chromepet,"Fast Food, Fried Chicken",3.8,500,39,1050,Zinger Burger
