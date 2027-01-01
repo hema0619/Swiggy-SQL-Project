@@ -11,4 +11,5 @@ javac *.java
 java Main
 ```
 
-## Output ![Uploading Screenshot 2027-01-01 210357.png…]()
+## Output <img width="1920" height="1080" alt="Screenshot 2027-01-01 210321" src="https://github.com/user-attachments/assets/71388ae5-f2e9-4ecb-808a-3d81dbef9f71" />
+
